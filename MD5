@@ -1,0 +1,16 @@
+4545737e602b192f6f738ce82bd3092f *DESCRIPTION
+90f8ed748262cce44d3756e551e1b628 *LICENSE
+0bc6534376520c775cae22195e24063a *NAMESPACE
+0e2261a913f02ca1289dcd1e2a74b553 *R/prompt_sheet.R
+87c54bfa3e0aa9bc733a8d2ecfab6e21 *R/urls.R
+b2e16261713aa4beb23b9d4b7b97b4c1 *README.md
+8eb692afa9ef3670187776ff18745c87 *man/make_prompt_sheet.Rd
+5952e958478684d15aa3c90a81e84059 *man/normalize_image_manifest.Rd
+0de2e3223dc44bd54b9ca7e6c261dba1 *man/normalize_product_metadata.Rd
+207cad2a658face8074cffc2d79ac3e1 *man/productshotai_prompt_sheet.Rd
+4f2bf7155b477c5889ffe81235414687 *man/productshotai_url.Rd
+7d0cb6c249f52d9542dd0aa1d32f3ced *man/productshotai_urls.Rd
+2a05dfe60670d85501886577e74310f9 *man/write_prompt_template.Rd
+06ee26764c108ca7d04d0212de0994eb *tests/testthat.R
+1face3f34197ddc54f6b29f46cd5c531 *tests/testthat/test-productshotai.R
+090eb65c412c0a0142f77a3ba836ae18 *tests/testthat/test-prompt-sheet.R
